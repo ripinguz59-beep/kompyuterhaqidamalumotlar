@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Aminboyev Shohrux</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      color: white;
+      background: #020617;
+      overflow-x: hidden;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(2, 6, 23, 0.8);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+    }
+
+    header h2 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #38bdf8;
+      left: 0;
+      bottom: -5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* ===== HOME ===== */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 80px;
+      background:
+        linear-gradient(rgba(2,6,23,0.75), rgba(2,6,23,0.75)),
+        url("https://images.unsplash.com/photo-1518770660439-4636190af475")
+        center / cover no-repeat;
+    }
+
+    .welcome {
+      font-size: 60px;
+      animation: slideDown 1.5s ease;
+    }
+
+    .subtitle {
+      font-size: 22px;
+      margin: 20px 0 30px;
+      animation: fadeIn 2.5s ease;
+    }
+
+    .hero button {
+      padding: 15px 40px;
+      border: none;
+      border-radius: 30px;
+      background: #38bdf8;
+      color: #020617;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.4s;
+      animation: slideUp 1.5s ease;
+    }
+
+    .hero button:hover {
+      transform: scale(1.1);
+      background: #0ea5e9;
+    }
+
+    /* ===== SECTION ===== */
+    section {
+      padding: 100px 60px;
+      background: #020617;
+      text-align: center;
+    }
+
+    /* ===== INFO ACCORDION ===== */
+    .info-box {
+      max-width: 800px;
+      margin: 25px auto;
+      border-radius: 15px;
+      overflow: hidden;
+      background: #0f172a;
+    }
+
+    .info-header {
+      padding: 22px;
+      font-size: 20px;
+      cursor: pointer;
+      background: #020617;
+      transition: 0.3s;
+    }
+
+    .info-header:hover {
+      background: #38bdf8;
+      color: #020617;
+    }
+
+    .info-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.6s ease;
+      padding: 0 25px;
+      text-align: left;
+    }
+
+    .info-content ul {
+      padding: 20px 0;
+    }
+
+    .info-content li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: black;
+      color: #aaa;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-60px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(60px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2>Shohrux</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#info">Kompyuter</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <div class="hero" id="home">
+    <div>
+      <h1 class="welcome">Assalomu alaykum</h1>
+      <p class="subtitle">
+        Aminboyev Shohrux site'iga xush kelibsiz
+      </p>
+      <button>Boshlash</button>
+    </div>
+  </div>
+
+  <!-- COMPUTER INFO -->
+  <section id="info">
+    <h2>💻 Kompyuter haqida ma'lumot</h2>
+
+    <div class="info-box">
+      <div class="info-header">🪟 Win + tugmalar</div>
+      <div class="info-content">
+        <ul>
+          <li><b>Win + D</b> — Desktopni ko‘rsatadi</li>
+          <li><b>Win + E</b> — File Explorer ochadi</li>
+          <li><b>Win + L</b> — Kompyuterni qulflaydi</li>
+          <li><b>Win + R</b> — Run oynasi</li>
+          <li><b>Win + I</b> — Settings</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <div class="info-header">⌨️ Ctrl + tugmalar</div>
+      <div class="info-content">
+        <ul>
+          <li><b>Ctrl + C</b> — Nusxa olish</li>
+          <li><b>Ctrl + V</b> — Joylashtirish</li>
+          <li><b>Ctrl + X</b> — Kesish</li>
+          <li><b>Ctrl + Z</b> — Orqaga qaytarish</li>
+          <li><b>Ctrl + A</b> — Barchasini belgilash</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    © 2026 Aminboyev Shohrux
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const headers = document.querySelectorAll(".info-header");
+
+    headers.forEach(header => {
+      header.addEventListener("click", () => {
+        const content = header.nextElementSibling;
+
+        if (content.style.maxHeight) {
+          content.style.maxHeight = null;
+        } else {
+          document.querySelectorAll(".info-content").forEach(c => {
+            c.style.maxHeight = null;
+          });
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
+
